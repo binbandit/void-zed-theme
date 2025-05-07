@@ -1,0 +1,8 @@
+id = "void-monochrome-theme"
+name = "VOID: Ultimate Monochrome"
+version = "1.0.0"
+schema_version = 1
+authors = ["Brayden Moon"]
+description = "A stunning monochrome theme with a pure black background and meticulously crafted grayscale palette that meets AAA accessibility standards"
+repository = "https://github.com/crazywolf132/monochrome-theme-zed"
+themes = ["themes/void.json"]
